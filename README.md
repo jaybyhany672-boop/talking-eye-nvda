@@ -73,3 +73,7 @@ If you continue this work
 -------------------------
 Take it, change it, publish it. Keep the licences and the notice with it, and say plainly what is
 finished and what is not, because the next blind user deserves to know before installing it.
+
+Testing
+-------
+This project is tested with BrowserStack.
